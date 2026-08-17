@@ -1,0 +1,16 @@
+Return_ID,Order_ID,Return_Date,Return_Reason,Refund_Amount
+Ret500243,Ord200130,2024-02-19,No Longer Needed,3469.0
+Ret500242,Ord207573,2024-09-07,No Longer Needed,8463.0
+Ret500241,Ord209583,2024-12-05,Found Better Price,11704.0
+Ret500238,Ord204720,2024-08-31,Wrong Item Shipped,8067.0
+Ret500247,Ord208854,2024-01-15,No Longer Needed,18171.0
+Ret500248,Ord201498,2024-12-11,Defective Product,13760.0
+Ret500239,Ord208517,2024-09-12,Wrong Item Shipped,8716.0
+Ret500236,Ord206831,2024-10-10,Item Not As Described,11046.0
+Ret500235,Ord200453,2024-06-28,Found Better Price,10500.0
+Ret500237,Ord201773,2024-12-29,Ordered By Mistake,18804.0
+Ret500240,Ord209852,2024-03-27,Item Not As Described,12605.0
+Ret500246,Ord201817,2024-08-25,Found Better Price,19017.0
+Ret500244,Ord202984,2024-11-11,Ordered By Mistake,
+Ret500245,Ord207306,2024-07-21,Item Not As Described,18522.0
+Ret500249,Ord209070,2024-04-29,Changed Mind,2445.0

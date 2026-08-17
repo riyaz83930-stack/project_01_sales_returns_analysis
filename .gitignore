@@ -1,0 +1,11 @@
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary analysis files
+visualization/green_tea_refund.csv
+visualization/green_tea_refund.xlsx
